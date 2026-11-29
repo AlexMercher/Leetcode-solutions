@@ -1,12 +1,12 @@
 {
   "easy_count": 255,
-  "hard_count": 44,
+  "hard_count": 45,
   "language_counts": {
-    "cpp": 482,
+    "cpp": 483,
     "java": 1,
     "python": 6
   },
-  "last_synced": "2026-11-28T16:35:36Z",
+  "last_synced": "2026-11-29T05:06:23Z",
   "medium_count": 188,
   "pending_commit_hash": "",
   "pending_push": false,
@@ -1679,6 +1679,18 @@
       "problem_number": 207,
       "problem_slug": "course-schedule",
       "problem_title": "Course Schedule"
+    },
+    "2076": {
+      "difficulty": "Hard",
+      "folder_name": "2076-process-restricted-friend-requests",
+      "languages": [
+        "cpp"
+      ],
+      "last_synced": "2026-11-29T05:06:23Z",
+      "notes": "",
+      "problem_number": 2076,
+      "problem_slug": "process-restricted-friend-requests",
+      "problem_title": "Process Restricted Friend Requests"
     },
     "2078": {
       "difficulty": "Easy",
@@ -5860,5 +5872,5 @@
     }
   },
   "schema_version": 1,
-  "total_solved": 487
+  "total_solved": 488
 }

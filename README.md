@@ -6,22 +6,22 @@ A curated collection of LeetCode solutions managed with [LeetSync](https://githu
 
 | Metric | Count |
 |--------|-------|
-| Total Solved | **487** |
+| Total Solved | **488** |
 | Easy | 255 |
 | Medium | 188 |
-| Hard | 44 |
+| Hard | 45 |
 
 ## Difficulty Distribution
 
 🟢 Easy &nbsp; **255** (52%)  
 🟡 Medium &nbsp; **188** (39%)  
-🔴 Hard &nbsp; **44** (9%)
+🔴 Hard &nbsp; **45** (9%)
 
 ## Language Distribution
 
 | Language | Solutions |
 |----------|----------|
-| C++ | 482 |
+| C++ | 483 |
 | Python | 6 |
 | Java | 1 |
 
@@ -29,8 +29,8 @@ A curated collection of LeetCode solutions managed with [LeetSync](https://githu
 
 | Problem | Difficulty | Languages |
 |---------|------------|-----------|
+| [2076. Process Restricted Friend Requests](./2076-process-restricted-friend-requests/README.md) | Hard | C++ |
 | [3947. Maximum Number of Items From Sale II](./3947-maximum-number-of-items-from-sale-ii/README.md) | Medium | C++ |
 | [3946. Maximum Number of Items From Sale I](./3946-maximum-number-of-items-from-sale-i/README.md) | Medium | C++ |
 | [3360. Stone Removal Game](./3360-stone-removal-game/README.md) | Easy | C++ |
 | [3934. Smallest Unique Subarray](./3934-smallest-unique-subarray/README.md) | Hard | C++ |
-| [3411. Maximum Subarray With Equal Products](./3411-maximum-subarray-with-equal-products/README.md) | Easy | C++ |
