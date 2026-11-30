@@ -2,12 +2,12 @@
   "easy_count": 255,
   "hard_count": 45,
   "language_counts": {
-    "cpp": 483,
+    "cpp": 484,
     "java": 1,
     "python": 6
   },
-  "last_synced": "2026-11-29T05:06:23Z",
-  "medium_count": 188,
+  "last_synced": "2026-11-30T04:26:39Z",
+  "medium_count": 189,
   "pending_commit_hash": "",
   "pending_push": false,
   "pending_since": "",
@@ -647,6 +647,18 @@
       "problem_number": 1356,
       "problem_slug": "sort-integers-by-the-number-of-1-bits",
       "problem_title": "Sort Integers by The Number of 1 Bits"
+    },
+    "1357": {
+      "difficulty": "Medium",
+      "folder_name": "1357-apply-discount-every-n-orders",
+      "languages": [
+        "cpp"
+      ],
+      "last_synced": "2026-11-30T04:26:39Z",
+      "notes": "",
+      "problem_number": 1357,
+      "problem_slug": "apply-discount-every-n-orders",
+      "problem_title": "Apply Discount Every n Orders"
     },
     "136": {
       "difficulty": "Easy",
@@ -5872,5 +5884,5 @@
     }
   },
   "schema_version": 1,
-  "total_solved": 488
+  "total_solved": 489
 }
