@@ -2,12 +2,12 @@
   "easy_count": 255,
   "hard_count": 45,
   "language_counts": {
-    "cpp": 484,
+    "cpp": 485,
     "java": 1,
     "python": 6
   },
-  "last_synced": "2026-11-30T04:26:39Z",
-  "medium_count": 189,
+  "last_synced": "2026-12-01T05:10:20Z",
+  "medium_count": 190,
   "pending_commit_hash": "",
   "pending_push": false,
   "pending_since": "",
@@ -395,6 +395,18 @@
       "problem_number": 120,
       "problem_slug": "triangle",
       "problem_title": "Triangle"
+    },
+    "1201": {
+      "difficulty": "Medium",
+      "folder_name": "1201-ugly-number-iii",
+      "languages": [
+        "cpp"
+      ],
+      "last_synced": "2026-12-01T05:10:20Z",
+      "notes": "",
+      "problem_number": 1201,
+      "problem_slug": "ugly-number-iii",
+      "problem_title": "Ugly Number III"
     },
     "121": {
       "difficulty": "Easy",
@@ -5884,5 +5896,5 @@
     }
   },
   "schema_version": 1,
-  "total_solved": 489
+  "total_solved": 490
 }
