@@ -2,12 +2,12 @@
   "easy_count": 255,
   "hard_count": 45,
   "language_counts": {
-    "cpp": 485,
+    "cpp": 486,
     "java": 1,
     "python": 6
   },
-  "last_synced": "2026-12-01T05:10:20Z",
-  "medium_count": 190,
+  "last_synced": "2026-12-02T11:00:58Z",
+  "medium_count": 191,
   "pending_commit_hash": "",
   "pending_push": false,
   "pending_since": "",
@@ -407,6 +407,18 @@
       "problem_number": 1201,
       "problem_slug": "ugly-number-iii",
       "problem_title": "Ugly Number III"
+    },
+    "1202": {
+      "difficulty": "Medium",
+      "folder_name": "1202-smallest-string-with-swaps",
+      "languages": [
+        "cpp"
+      ],
+      "last_synced": "2026-12-02T11:00:58Z",
+      "notes": "",
+      "problem_number": 1202,
+      "problem_slug": "smallest-string-with-swaps",
+      "problem_title": "Smallest String With Swaps"
     },
     "121": {
       "difficulty": "Easy",
@@ -5896,5 +5908,5 @@
     }
   },
   "schema_version": 1,
-  "total_solved": 490
+  "total_solved": 491
 }
