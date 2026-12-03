@@ -1,12 +1,12 @@
 {
   "easy_count": 255,
-  "hard_count": 45,
+  "hard_count": 46,
   "language_counts": {
-    "cpp": 486,
+    "cpp": 487,
     "java": 1,
     "python": 6
   },
-  "last_synced": "2026-12-02T11:00:58Z",
+  "last_synced": "2026-12-03T10:57:20Z",
   "medium_count": 191,
   "pending_commit_hash": "",
   "pending_push": false,
@@ -419,6 +419,18 @@
       "problem_number": 1202,
       "problem_slug": "smallest-string-with-swaps",
       "problem_title": "Smallest String With Swaps"
+    },
+    "1203": {
+      "difficulty": "Hard",
+      "folder_name": "1203-sort-items-by-groups-respecting-dependencies",
+      "languages": [
+        "cpp"
+      ],
+      "last_synced": "2026-12-03T10:57:20Z",
+      "notes": "",
+      "problem_number": 1203,
+      "problem_slug": "sort-items-by-groups-respecting-dependencies",
+      "problem_title": "Sort Items by Groups Respecting Dependencies"
     },
     "121": {
       "difficulty": "Easy",
@@ -5908,5 +5920,5 @@
     }
   },
   "schema_version": 1,
-  "total_solved": 491
+  "total_solved": 492
 }
