@@ -1,12 +1,12 @@
 {
-  "easy_count": 255,
+  "easy_count": 256,
   "hard_count": 46,
   "language_counts": {
-    "cpp": 487,
+    "cpp": 488,
     "java": 1,
     "python": 6
   },
-  "last_synced": "2026-12-03T10:57:20Z",
+  "last_synced": "2026-12-04T12:26:11Z",
   "medium_count": 191,
   "pending_commit_hash": "",
   "pending_push": false,
@@ -4178,6 +4178,18 @@
       "problem_slug": "minimum-xor-path-in-a-grid",
       "problem_title": "Minimum XOR Path in a Grid"
     },
+    "3884": {
+      "difficulty": "Easy",
+      "folder_name": "3884-first-matching-character-from-both-ends",
+      "languages": [
+        "cpp"
+      ],
+      "last_synced": "2026-12-04T12:26:11Z",
+      "notes": "",
+      "problem_number": 3884,
+      "problem_slug": "first-matching-character-from-both-ends",
+      "problem_title": "First Matching Character From Both Ends"
+    },
     "3886": {
       "difficulty": "Hard",
       "folder_name": "3886-sum-of-sortable-integers",
@@ -5920,5 +5932,5 @@
     }
   },
   "schema_version": 1,
-  "total_solved": 492
+  "total_solved": 493
 }
