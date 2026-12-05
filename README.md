@@ -6,22 +6,22 @@ A curated collection of LeetCode solutions managed with [LeetSync](https://githu
 
 | Metric | Count |
 |--------|-------|
-| Total Solved | **493** |
+| Total Solved | **494** |
 | Easy | 256 |
-| Medium | 191 |
+| Medium | 192 |
 | Hard | 46 |
 
 ## Difficulty Distribution
 
 🟢 Easy &nbsp; **256** (52%)  
-🟡 Medium &nbsp; **191** (39%)  
+🟡 Medium &nbsp; **192** (39%)  
 🔴 Hard &nbsp; **46** (9%)
 
 ## Language Distribution
 
 | Language | Solutions |
 |----------|----------|
-| C++ | 488 |
+| C++ | 489 |
 | Python | 6 |
 | Java | 1 |
 
@@ -29,8 +29,8 @@ A curated collection of LeetCode solutions managed with [LeetSync](https://githu
 
 | Problem | Difficulty | Languages |
 |---------|------------|-----------|
+| [3561. Resulting String After Adjacent Removals](./3561-resulting-string-after-adjacent-removals/README.md) | Medium | C++ |
 | [3884. First Matching Character From Both Ends](./3884-first-matching-character-from-both-ends/README.md) | Easy | C++ |
 | [1203. Sort Items by Groups Respecting Dependencies](./1203-sort-items-by-groups-respecting-dependencies/README.md) | Hard | C++ |
 | [1202. Smallest String With Swaps](./1202-smallest-string-with-swaps/README.md) | Medium | C++ |
 | [1201. Ugly Number III](./1201-ugly-number-iii/README.md) | Medium | C++ |
-| [1357. Apply Discount Every n Orders](./1357-apply-discount-every-n-orders/README.md) | Medium | C++ |

@@ -2,12 +2,12 @@
   "easy_count": 256,
   "hard_count": 46,
   "language_counts": {
-    "cpp": 488,
+    "cpp": 489,
     "java": 1,
     "python": 6
   },
-  "last_synced": "2026-12-04T12:26:11Z",
-  "medium_count": 191,
+  "last_synced": "2026-12-05T08:46:58Z",
+  "medium_count": 192,
   "pending_commit_hash": "",
   "pending_push": false,
   "pending_since": "",
@@ -3686,6 +3686,18 @@
       "problem_slug": "minimum-swaps-to-sort-by-digit-sum",
       "problem_title": "Minimum Swaps to Sort by Digit Sum"
     },
+    "3561": {
+      "difficulty": "Medium",
+      "folder_name": "3561-resulting-string-after-adjacent-removals",
+      "languages": [
+        "cpp"
+      ],
+      "last_synced": "2026-12-05T08:46:58Z",
+      "notes": "",
+      "problem_number": 3561,
+      "problem_slug": "resulting-string-after-adjacent-removals",
+      "problem_title": "Resulting String After Adjacent Removals"
+    },
     "3568": {
       "difficulty": "Medium",
       "folder_name": "3568-minimum-moves-to-clean-the-classroom",
@@ -5932,5 +5944,5 @@
     }
   },
   "schema_version": 1,
-  "total_solved": 493
+  "total_solved": 494
 }
